@@ -1,106 +1,128 @@
-# 🧹 CleanCast — Event Cleaning Requirement Predictor
+# 🧹 CleanCast — AI Event Cleaning Intelligence Platform  
 
-An AI-powered Streamlit dashboard that predicts **post-event cleaning requirements**
-(waste generated, staff needed, cleaning time) using **Random Forest Regressors**.
-
----
-
-## 📁 Project Structure
-
-```
-cleancast/
-├── app.py              ← Main Streamlit application (single file)
-├── requirements.txt    ← Python dependencies
-└── README.md           ← This file
-```
+> Predict. Optimize. Execute.  
+> Turning post-event chaos into precision.
 
 ---
 
-## ⚡ Quick Start (Windows)
+## 🌐 Live Demo  
 
-### Step 1 — Install Python 3.10 or higher
-Download from https://www.python.org/downloads/
-
-### Step 2 — Open PowerShell in this folder
-Right-click inside the `cleancast` folder → "Open in Terminal"
-
-### Step 3 — Install dependencies
-```powershell
-pip install -r requirements.txt
-```
-
-### Step 4 — Run the app
-```powershell
-python -m streamlit run app.py
-```
-
-A browser tab will open automatically at **http://localhost:8501**
+🚀 **Render Deployment:** https://cleancast-app.onrender.com  
+💻 **GitHub Repository:** https://github.com/ZahikAbasdar/Data-forecast-app  
 
 ---
 
-## 🚀 Quick Start (Mac / Linux)
+## 🧠 What is CleanCast?
 
-```bash
-pip install -r requirements.txt
-python -m streamlit run app.py
-```
+CleanCast is an AI-powered decision intelligence platform that predicts **post-event cleaning requirements** with high accuracy.
+
+Instead of guesswork, it delivers **data-driven forecasts** for:
+- Waste generated  
+- Cleaning staff required  
+- Cleaning time  
+
+Think of it as a **digital operations brain for event management**.
 
 ---
 
-## 📊 Features
+## ⚡ Why CleanCast?
 
-| Page | Description |
-|---|---|
-| 🏠 Home | Overview, KPI cards, sample dataset, statistics |
-| 🔮 Prediction | Input form → AI predictions + gauge + comparison chart |
-| 📊 Analytics | 6 interactive Plotly charts exploring the dataset |
-| 🧪 Model Performance | R² scores, MAE, feature importance, radar chart |
+Event operations often suffer from:
+- 💸 Overstaffing or understaffing  
+- ⏳ Inefficient planning  
+- 📉 Lack of predictive insights  
+
+CleanCast eliminates uncertainty by transforming raw inputs into **actionable intelligence**.
+
+---
+
+## 🧪 Core Capabilities
+
+### 🔮 Smart Prediction Engine
+- AI-driven forecasting using Random Forest models  
+- Multi-target predictions in real time  
+
+### 📊 Interactive Analytics Dashboard
+- 6+ dynamic visualizations using Plotly  
+- Pattern discovery across event scenarios  
+
+### 🧠 Machine Learning Core
+- Separate models for each output variable  
+- Optimized for performance and accuracy  
+
+### ⚙️ Real-Time Decision Support
+- Instant results from user inputs  
+- KPI cards, gauges, and comparison charts  
+
+---
+
+## 🏗️ System Architecture
 
 ---
 
 ## 🤖 Machine Learning Details
 
-- **Algorithm**: `RandomForestRegressor` (scikit-learn)
-- **Trees**: 200 per model
-- **Max Depth**: 12
-- **Models**: 3 separate RF models for each target:
-  - `waste_generated_kg`
-  - `cleaning_staff_required`
-  - `cleaning_time_hours`
-- **Dataset**: 1 200-row synthetic dataset generated with domain-aware multipliers
-- **Split**: 80% train / 20% test
-- **Metrics**: R² Score + Mean Absolute Error (MAE)
+| Component | Details |
+|----------|--------|
+| Algorithm | RandomForestRegressor |
+| Models | 3 independent models |
+| Trees | 200 |
+| Max Depth | 12 |
+| Dataset | 1200 synthetic samples |
+| Split | 80% Train / 20% Test |
+| Metrics | R² Score, MAE |
 
 ---
 
-## 📦 Dependencies
+## 📊 Feature Highlights
 
-| Package | Purpose |
-|---|---|
-| streamlit | Web UI framework |
-| pandas | Data manipulation |
-| numpy | Numerical computing |
-| scikit-learn | Machine learning (RandomForest) |
-| matplotlib | Feature importance bar charts |
-| plotly | Interactive analytics charts |
+- 📈 KPI-based dashboard  
+- 🎯 Gauge visualizations for predictions  
+- 📉 Comparative analytics charts  
+- 🧠 Feature importance analysis  
+- ⚡ Cached model training for speed  
 
 ---
 
-## 🛠️ Troubleshooting
+## 🚀 Deployment (Render)
 
-**"streamlit is not recognized"**
-→ Use `python -m streamlit run app.py` instead of `streamlit run app.py`
+This app is deployed on Render.
 
-**"ModuleNotFoundError"**
-→ Run `pip install -r requirements.txt` again
+### ⚙️ Configuration Used
 
-**App opens but shows blank page**
-→ Wait 5-10 seconds for models to train on first load
+**Build Command**
+```bash
+pip install -r requirements.txt
+streamlit run app.py --server.port=10000 --server.address=0.0.0.0
+cleancast/
+├── app.py
+├── requirements.txt
+└── README.md
 
----
+🧰 Tech Stack
+Frontend: Streamlit
+Backend: Python
+Machine Learning: Scikit-learn
+Visualization: Plotly, Matplotlib
+Deployment: Render
+🛠️ Run Locally
+pip install -r requirements.txt
+python -m streamlit run app.py
 
-## 📝 Notes
+🧠 Design Philosophy
 
-- All data is **synthetic** — generated programmatically on each run
-- Models are cached with `@st.cache_resource` so they train only once per session
-- No external datasets or API keys required
+CleanCast is built on three principles:
+
+Simplicity of input
+Power of prediction
+Clarity of insights
+🔮 Future Scope
+Real-world dataset integration
+Advanced ML models (XGBoost, Deep Learning)
+API-based prediction service
+Multi-event forecasting system
+Mobile-friendly UI
+👨‍💻 Author
+
+Zahik Abas
+Data Analyst & Software Engineer
