@@ -1,6 +1,6 @@
 # 🧹 CleanCast — AI Event Cleaning Intelligence Platform  
 
-> Predict. Optimize. Execute.  
+> Predict. Optimize AND Execute.  
 > Turning post-event chaos into precision.
 
 ---
